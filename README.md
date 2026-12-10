@@ -1,9 +1,9 @@
 # The City That Remembers
 
-**Abrir o site:** https://claude.ai/artifact/NXCr3BnhTXt1uMmohE9my9
+**Abrir o site:** https://yusa172.github.io/The-City-That-Remembers/
 
-- Versão app (dentro de um telemóvel): https://claude.ai/artifact/NXCr3BnhTXt1uMmohE9my9#app
-- Registo acessível: https://claude.ai/artifact/NXCr3BnhTXt1uMmohE9my9#registo
+- Versão app (dentro de um telemóvel): https://yusa172.github.io/The-City-That-Remembers/#app
+- Registo acessível: https://yusa172.github.io/The-City-That-Remembers/#registo
 
 Protótipo clicável de uma rede social geográfica de memórias sobre a Covilhã.
 

@@ -1,9 +1,9 @@
-# The City That Remembers
+# Linger
 
-**Abrir o site:** https://yusa172.github.io/The-City-That-Remembers/
+**Abrir o site:** https://yusa172.github.io/Linger/
 
-- Versão app (dentro de um telemóvel): https://yusa172.github.io/The-City-That-Remembers/#app
-- Registo acessível: https://yusa172.github.io/The-City-That-Remembers/#registo
+- Versão app (dentro de um telemóvel): https://yusa172.github.io/Linger/#app
+- Registo acessível: https://yusa172.github.io/Linger/#registo
 
 Protótipo clicável de uma rede social geográfica de memórias sobre a Covilhã.
 
